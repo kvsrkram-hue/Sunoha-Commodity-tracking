@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01 17:55 UTC",
+ "updated": "2026-12-02 23:02 UTC",
  "prices": {
-  "KC": 2.6345,
-  "CC": 5249.0,
-  "ZW": 5.945,
-  "ZC": 4.62,
-  "ZS": 12.735
+  "KC": 2.6645,
+  "CC": 5461.0,
+  "ZW": 5.9475,
+  "ZC": 4.655,
+  "ZS": 12.74
  },
  "macros": {
-  "CL": 86.09,
-  "GC": 3628.8999,
-  "SI": 43.32,
-  "HG": 5.5865,
-  "US10Y": 5.056,
-  "DXY": 104.703,
-  "USDINR": 92.49,
+  "CL": 87.44,
+  "GC": 3686.1001,
+  "SI": 44.74,
+  "HG": 5.659,
+  "US10Y": 5.076,
+  "DXY": 104.825,
+  "USDINR": 92.97,
   "FED": 3.63
  },
  "sources": {
@@ -34,17 +34,17 @@
  },
  "note": "Free feed (Stooq/Yahoo). RC robusta & CW cashew have no free exchange feed - use AI sync or broker quotes for those.",
  "errors": [
-  "KC:from_stooq:URLError",
-  "CC:from_stooq:URLError",
-  "ZW:from_stooq:URLError",
-  "ZC:from_stooq:URLError",
-  "ZS:from_stooq:URLError",
-  "CL:from_stooq:URLError",
-  "GC:from_stooq:URLError",
-  "SI:from_stooq:URLError",
-  "HG:from_stooq:URLError",
-  "US10Y:from_stooq:URLError",
-  "DXY:from_stooq:URLError",
-  "USDINR:from_stooq:URLError"
+  "KC:from_stooq:HTTPError",
+  "CC:from_stooq:HTTPError",
+  "ZW:from_stooq:HTTPError",
+  "ZC:from_stooq:HTTPError",
+  "ZS:from_stooq:HTTPError",
+  "CL:from_stooq:HTTPError",
+  "GC:from_stooq:HTTPError",
+  "SI:from_stooq:HTTPError",
+  "HG:from_stooq:HTTPError",
+  "US10Y:from_stooq:HTTPError",
+  "DXY:from_stooq:HTTPError",
+  "USDINR:from_stooq:HTTPError"
  ]
 }
