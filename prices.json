@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01 08:43 UTC",
+ "updated": "2027-01-02 08:04 UTC",
  "prices": {
   "KC": 2.82,
-  "CC": 5167.0
+  "CC": 5222.0
  },
  "macros": {
   "US10Y": 5.2,
   "DXY": 107.44,
-  "USDINR": 93.635,
+  "USDINR": 93.55,
   "FED": 3.63
  },
  "sources": {
